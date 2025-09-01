@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (2aeb623e1d, 2025-05-12)"
+   sodipodi:docname="icon.svg"
+   inkscape:export-filename="../80a887aa/icon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.74715775"
+     inkscape:cx="54.874623"
+     inkscape:cy="368.7307"
+     inkscape:window-width="1854"
+     inkscape:window-height="1011"
+     inkscape:window-x="66"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter27"
+       x="-0.11294118"
+       y="-0.064"
+       width="1.2258824"
+       height="1.128">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood26" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="8.000000"
+         id="feGaussianBlur26" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="0.000000"
+         dy="0.000000"
+         id="feOffset26" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite26" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite27" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter29"
+       x="-0.11294118"
+       y="-0.064"
+       width="1.2258824"
+       height="1.128">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood27" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="8.000000"
+         id="feGaussianBlur27" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="0.000000"
+         dy="0.000000"
+         id="feOffset27" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite28" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite29" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter42"
+       x="-0.14117647"
+       y="-0.08"
+       width="1.2823529"
+       height="1.16">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood41" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="10.000000"
+         id="feGaussianBlur41" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="0.000000"
+         dy="0.000000"
+         id="feOffset41" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite41" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite42" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter44"
+       x="-0.14117647"
+       y="-0.08"
+       width="1.2823529"
+       height="1.16">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood42" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="10.000000"
+         id="feGaussianBlur42" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="0.000000"
+         dy="0.000000"
+         id="feOffset42" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite43" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite44" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path7"
+       style="fill:#000000;stroke-width:0.856533;filter:url(#filter29)"
+       d="m 600.50764,294.81376 -40,40 v 90 40 90 40 h 40 90 l 40,-40 v -90 -40 h -40 -90 v -90 h 130 v -40 z m 0,170 h 90 v 90 h -90 z" />
+    <path
+       id="path8"
+       style="fill:#2d2d2d;fill-opacity:1;stroke-width:0.856533;filter:url(#filter27)"
+       d="m 492.97385,-232.40001 v 130 l 40,40.000001 h 90 v 130 h 40 v -130 -40.000001 -130 h -40 v 130 h -90 v -130 z"
+       sodipodi:nodetypes="cccccccccccccc" />
+    <rect
+       style="fill:#454545;fill-opacity:1"
+       id="rect30"
+       width="116.10905"
+       height="276"
+       x="-177.32239"
+       y="20.353306" />
+    <rect
+       style="fill:#454545;fill-opacity:1"
+       id="rect31"
+       width="188.10905"
+       height="51.582253"
+       x="32.120152"
+       y="549.40887" />
+    <rect
+       style="fill:#252525;fill-opacity:1;stroke-width:0.779515"
+       id="rect33"
+       width="15"
+       height="20"
+       x="-134.26787"
+       y="460.95071" />
+    <rect
+       style="fill:#252525;fill-opacity:1;stroke-width:0.779515"
+       id="rect33-7"
+       width="15"
+       height="20"
+       x="335.06451"
+       y="157.32239"
+       transform="rotate(90)" />
+    <path
+       id="rect36"
+       style="fill:#787878;fill-opacity:1;stroke-width:1.00535"
+       d="m -66.468184,470.95071 -20,-20 v 20 z" />
+    <g
+       id="g44"
+       transform="matrix(0.791001,0,0,0.791001,46.867047,53.503748)">
+      <path
+         id="path35"
+         style="fill:#252525;fill-opacity:1;filter:url(#filter42)"
+         d="m 106.68046,106 -20.000003,20 v 20 90 40 110 l 20.000003,20 h 20 110 l 20,-20 V 366 256 l -20,-20 h -110 v -90 h 130 v -40 h -130 z m 20,170 h 90 v 90 h -90 z" />
+      <path
+         id="path37"
+         style="fill:#0984e3;fill-opacity:1;stroke-width:1.00535;filter:url(#filter44)"
+         d="m 272.10005,106 v 150 l 20,20 h 20 90 v 130 h 40 V 276 236 106 h -40 v 130 h -90 V 106 Z" />
+    </g>
+    <path
+       id="path36"
+       style="fill:#252525;fill-opacity:1"
+       d="m -29.307639,340.06451 v 20 l -20,-20 z" />
+  </g>
+</svg>
